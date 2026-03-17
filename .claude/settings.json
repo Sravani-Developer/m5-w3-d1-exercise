@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/srava/OneDrive/Desktop/w3-d1 -type f ! -path */node_modules/* ! -path */.cache/* ! -path */dist/* ! -path */.DS_Store ! -path */venv/* ! -path */*.lock)",
+      "Bash(find /c/Users/srava/OneDrive/Desktop/w3-d1 -maxdepth 3 -type d ! -path */node_modules/* ! -path */.cache/* ! -path */dist/* ! -path */venv/*)"
+    ]
+  }
+}

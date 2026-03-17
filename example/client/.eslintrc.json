@@ -1,0 +1,7 @@
+{
+  "rules": {
+    "react/jsx-filename-extension": "off",
+    "react/react-in-jsx-scope": "off",
+    "jsx-a11y/href-no-hash": "off"
+  }
+}

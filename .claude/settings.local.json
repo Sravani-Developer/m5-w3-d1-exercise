@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/srava/OneDrive/Desktop/w3-d1 -maxdepth 3 -type f \\\\\\(-name package.json -o -name .gitignore -o -name README* -o -name tsconfig.json -o -name webpack.config.js -o -name *.js -o -name *.ts \\\\\\) ! -path */node_modules/* ! -path */.cache/* ! -path */dist/*)",
+      "Bash(find /c/Users/srava/OneDrive/Desktop/w3-d1/example -type f ! -path */node_modules/* ! -path */.cache/* ! -path */dist/*)",
+      "Bash(for dir:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Users/srava/OneDrive/Desktop/w3-d1/**)",
+      "Bash(done)",
+      "Bash(npx eslint:*)"
+    ]
+  }
+}
