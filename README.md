@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # React Simple OAuth2 Login
 
 > :trophy: **Credits**: this component is based on [React GitHub Login](https://github.com/checkr/react-github-login) by [Checkr](https://checkr.com/).
@@ -156,6 +155,3 @@ Callback for errors raised during login.
 
     * Spin the project off from React GitHub Login
     * Make it support various OAuth2 providers, only for Authorization Code flow
-=======
-# m5-w3-d1-exercise
->>>>>>> f3aa9a40b8507c5587e3201e95d292302c0e8c33
